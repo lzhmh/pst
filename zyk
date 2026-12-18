@@ -2,12 +2,12 @@
 {
 "urls": [        
 	          
-	   {"url":"https://git.acwing.com/LZHMH/uniwb/-/raw/main/uniwb","name":"①Ⓤ联信ACW"},
+	   {"url":"https://git.acwing.com/lzhmh/uniwb/-/raw/main/uniwb","name":"①Ⓤ联信ACW"},
        {"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb","name":"②Ⓤ联信HRA"},
        {"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uniwb","name":"③Ⓤ联信CDN"}, 
        {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb","name":"④Ⓤ联信Gh"},
        
-       {"url":"https://git.acwing.com/LZHMH/pd/-/raw/main/30","name":"①Ⓜ️豫ACW"},
+       {"url":"https://git.acwing.com/lzhmh/pd/-/raw/main/30","name":"①Ⓜ️豫ACW"},
        {"url":"https://raw.githubusercontent.com/lzhmh/pd/main/30","name":"②Ⓜ️豫HRA"},
        {"url":"https://cdn.jsdelivr.net/gh/lzhmh/pd@main/30","name":"③Ⓜ️豫CDN"},
        {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30","name":"④Ⓜ️豫Gh"},
