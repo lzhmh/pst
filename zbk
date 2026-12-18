@@ -1,26 +1,24 @@
 //261217
 {
-"urls": [        
-	          
+"urls": [    
        {"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb","name":"①Ⓤ联信HRA"},
        {"url":"https://cdn.jsdelivr.net/gh/lzhmh/uniwb@main/uniwb","name":"②Ⓤ联信CDN"}, 
        {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb","name":"③Ⓤ联信Gh"},
-	   {"url":"https://git.acwing.com/lzhmh/uniwb/-/raw/main/uniwb","name":"④Ⓤ联信ACW"},
        
        {"url":"https://raw.githubusercontent.com/lzhmh/pd/main/30","name":"①Ⓜ️豫HRA"},
        {"url":"https://cdn.jsdelivr.net/gh/lzhmh/pd@main/30","name":"②Ⓜ️豫CDN"},
        {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30","name":"③Ⓜ️豫Gh"},
-       {"url":"https://git.acwing.com/lzhmh/pd/-/raw/main/30","name":"④Ⓜ️豫ACW"},
        	   
        {"url":"https://gitee.com/hnkfmh/Mobtee/raw/master/33","name":"Ⓜ️豫移T"},
        {"url":"https://gitee.com/hnkfmh/Unitee/raw/master/22","name":"Ⓤ联信T"},
 
-       {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/3t","name":"🍭测试G"},
+       {"url":"https://raw.githubusercontent.com/lzhmh/pd/main/3t","name":"🍭测试G"},
        {"url":"https://gitee.com/hnkfmh/cs/raw/master/22","name":"🍭测试T"},
 
        ///{"url":"https://notabug.org/lzhmh/notaMob/raw/master/77","name":"④📱豫移N"},
        ///{"url":"https://pastebin.com/raw/t55EkYEg","name":"⑤📱豫移P"},
        ///{"url":"https://notabug.org/lzhmh/notaUni/raw/master/66","name":"④☎联信N"},
+       ///{"url":"https://git.acwing.com/lzhmh/pd/-/raw/main/30","name":"④Ⓜ️豫ACW"},
  //-------🌈🌈🌈🌈🌈🌈🌈🌈260329①②③④⑤⑥⑦⑧⑨🌈🌈🌈🌈📽️🌈🌈🌈🌈🌈🏃🌈💻🌈🌈🌈🌈🌈🌈🌈-Ⓜ️Ⓤ--❤️ 🏃❤️ 💜  
 	   
        {"url":"https://7337.kstore.space/twvip/%E8%87%AA%E7%94%A8%E6%B5%8B%E8%AF%95.json","name":"twvip"},
