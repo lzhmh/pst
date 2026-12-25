@@ -1,5 +1,8 @@
 {"storeHouse":[
 {"sourceName":"gaotianliuyun仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/hd9211/Tvbox1@main/gaotianliuyun.json"},
+{"sourceName":"常用gitlab仓库","sourceUrl":"https://gitlab.com/jixiejishu/tvboxinformation/-/raw/main/tvboxtools/jk/dxl/T&S.txt"},
+{"sourceName":"常用酷云","sourceUrl":"https://fastlink.cokey.xyz/f/RNBYso/T&S.txt"},
+{"sourceName":"小盒子多仓","sourceUrl":"http://xhztv.top/DC.txt"},
 {"sourceName":"优质","sourceUrl":"https://fastly.jsdelivr.net/gh/hd9211/Tvbox1@main/优质.json"},
 {"sourceName":"拾光仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/xmbjm/svip@main/dc.json"},
 {"sourceName":"拾光仓库","sourceUrl":"https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/main/dc.json"},
