@@ -42,7 +42,7 @@
 {"sourceName":"宝盒","sourceUrl":"https://fastly.jsdelivr.net/gh/guot55/yg@main/dc2.json"},
 {"sourceName":"宝盒","sourceUrl":"https://fastly.jsdelivr.net/gh/guot55/yg@main/dc3.json"},
 {"sourceName":"宝盒视界","sourceUrl":"https://fastly.jsdelivr.net/gh/guot55/yg@main/ysdc.json"}
-{"sourceName":"月光宝盒max多仓","sourceUrl":"http://ygbh.site/max.php"}
+
 {"sourceName":"奇奇单仓","sourceUrl":"https://12586.kstore.space/123.txt"},
 {"sourceName":"真心","sourceUrl":"https://fastly.jsdelivr.net/gh/panni521/TVbox@main/ZX/真心.json"},
 {"sourceName":"cygoy","sourceUrl":"https://fastly.jsdelivr.net/gh/cygoy/tvbox@main/url.txt"},
@@ -69,12 +69,11 @@
 {"sourceName":"幸福年年","sourceUrl":"https://fastly.jsdelivr.net/gh/2124662895/yydhj@mainvhh/cfvb.json"}
 {"sourceName":"幸福年年","sourceUrl":"https://fastly.jsdelivr.net/gh/2124662895/yydhj@mainvhh/0202.json"},
 {"sourceName":"幸福年年","sourceUrl":"https://fastly.jsdelivr.net/gh/2124662895/yydhj@mainvhh/8080.json"}
-{"sourceName":"坤哥视频","sourceUrl":"https://raw.gitmirror.com/kgsp/tv/box/666.api"}
+
 {"sourceName":"蜗牛科技仓","sourceUrl":"https://fastly.jsdelivr.net/gh/woniuxs/TVBOX@main/DS"},
 {"sourceName":"蜗牛科技仓","sourceUrl":"https://fastly.jsdelivr.net/gh/woniuxs/TVBOX@main/DS.txt"},
 {"sourceName":"蜗牛科技仓","sourceUrl":"https://fastly.jsdelivr.net/gh/woniuxs/TVBOX@main/DS原文"}
-{"sourceUrl":"https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.txt","sourceName":"1771245847"},
-{"sourceName":"潇洒单仓","sourceUrl":"https://9877.kstore.space/AnotherDS/api.json"}
+{"sourceUrl":"https://bitbucket.org/1771245847/tvbox/raw/main/tvbox.txt","sourceName":"1771245847"}
 //
 //
 {"sourceName":"心动仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/心动仓库.txt"},
@@ -126,15 +125,15 @@
 
 //https://fastly.jsdelivr.net/gh/jixiejishu/tvboxinformation@main/tvboxtools/jk/dck/duo.txt
 //https://codeberg.org/jixiejishu/tvboxinformation/raw/branch/main/tvboxtools/jk/dck/duo.txt
-{"sourceName": "☘️奇奇单仓☘️","sourceUrl": "http://z.qiqiv.cn/123"},
+
 {"sourceName": "🔩常用jsdelivr🔩","sourceUrl": "https://cdn.jsdelivr.net/gh/jixiejishu/tvboxinformation@main/tvboxtools/jk/dxl/T%26S.txt"},
 {"sourceName": "🔩常用gh加速🔩","sourceUrl": "https://gh-proxy.org/https://raw.githubusercontent.com/jixiejishu/tvboxinformation/main/tvboxtools/jk/dxl/T%26S.txt"}
-{"sourceName": "🔩常用gitlab🔩","sourceUrl": "https://gitlab.com/jixiejishu/tvboxinformation/-/raw/main/tvboxtools/jk/dxl/T&S.txt "},
-{"sourceName": "🔩常用酷云🔩","sourceUrl": "https://fastlink.cokey.xyz/f/RNBYso/T&S.txt"},
-{"sourceName": "🌹欧歌主仓库🌹","sourceUrl": "https://xn.v.nxog.top/nxog/oua.php"},
-{"sourceName": "🌹欧歌备1仓库🌹","sourceUrl": "https://by1.430520.xyz"},
-{"sourceName": "🌷欧歌备2仓库🌷","sourceUrl": "https://by2.nxog.eu.org"},
-{"sourceName": "☘️欧歌本地多线路☘️","sourceUrl": "clan://localhost/tvbox/dc.txt"},
+
+
+
+
+
+
 {"sourceName": "☘️匿名单仓☘️","sourceUrl": "https://12586.kstore.space/123.txt"},
 
 //https://fastly.jsdelivr.net/gh/jixiejishu/tvboxinformation@main/tvboxtools/jk/dck/og.txt
@@ -157,8 +156,7 @@
 
 //https://fastly.jsdelivr.net/gh/mcp2016/TVBox@main/house.json
 {"sourceName":"🦅鹏九多仓","sourceUrl":"https://mcp2016.github.io/TVBox/urls.json"}
-{"sourceName":"小盒子多仓（备）","sourceUrl":"http://xhztv.top/DC.txt"},
-{"sourceName":"挺好分享多仓","sourceUrl":"http://ztha.top/TVBox/GYCK.json"}
+
 
 //https://gitee.com/wxej/wxrj/raw/master/wx.json
 {"sourceName":"💚无邪优选仓🍭热门推荐🍭","sourceUrl":"https://fastly.jsdelivr.net/gh/wxrjck/-YSC-@main/yx.txt"},
@@ -199,16 +197,14 @@
 //https://fastly.jsdelivr.net/gh/zitengjushi/zitengjushi.github.io@main/duocang.json
 
 {"sourceName":"github","sourceUrl":"https://gh-proxy.org/https://raw.githubusercontent.com/zitengjushi/zitengjushi.github.io/main/github.json"}
-{"sourceName":"拾光多仓","sourceUrl":"http://xmbjm.fh4u.org/dc.txt"},
-{"sourceName":"小盒子多仓","sourceUrl":"http://xhztv.top/dc/"}
+
 
 //https://fastly.jsdelivr.net/gh/tianyue111/tvboxsource@main/tvbox_multi.json
 {"sourceName":"[92ms] 我的","sourceUrl":"https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json"},
 {"sourceName":"[121ms] 我的","sourceUrl":"https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"},
 {"sourceName":"[124ms] 我的","sourceUrl":"https://iptv-org.github.io/iptv/categories/news.m3u"},
 {"sourceName":"[177ms] 我的","sourceUrl":"https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json"},
-{"sourceName":"[197ms] 荐片","sourceUrl":"https://tv.203511.xyz/0821.json"},
-{"sourceName":"[373ms] 我的","sourceUrl":"https://teach.link/7BgCf8"}
+
 {"sourceName":"[51ms] 宝盒VIP","sourceUrl":"https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json"},
 {"sourceName":"[63ms] ok","sourceUrl":"https://raw.liucn.cc/box/m.json"}
 {"sourceName":"[149ms] 香雅情","sourceUrl":"https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json"},
@@ -256,8 +252,7 @@
 {"sourceName":"[254ms] https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u","sourceUrl":"https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u"}
 {"sourceName":"[283ms] TvBox 单仓","sourceUrl":"https://gh-proxy.com/https://raw.githubusercontent.com/1771245847/TvBox/master/tvbox.json"}
 {"sourceName":"[358ms] Noimank · 多仓","sourceUrl":"https://gh-proxy.com/https://raw.githubusercontent.com/noimank/tvbox/master/tvboxmuti.json"},
-{"sourceName":"[362ms] 5","sourceUrl":"https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json"},
-{"sourceName":"[362ms] 我的","sourceUrl":"https://teach.link/7BgCf8"}
+{"sourceName":"[362ms] 5","sourceUrl":"https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json"}
 {"sourceName":"[488ms] 1","sourceUrl":"https://9280.kstore.vip/aiwex.json"}
 {"sourceName":"[571ms] 01","sourceUrl":"https://pz.v88.qzz.io?format=2&source=full"}
 {"sourceName":"[609ms] 摸鱼儿","sourceUrl":"https://6800.kstore.vip/fish.json"}
@@ -270,7 +265,7 @@
 
 //https://fastly.jsdelivr.net/gh/lkm888/tvyuan@master/tvbox_multi.json
 {"sourceName":"[60ms] 我的","sourceUrl":"https://iptv-org.github.io/iptv/categories/news.m3u"},
-{"sourceName":"[64ms] 荐片","sourceUrl":"https://tv.203511.xyz/0821.json"},
+
 {"sourceName":"[64ms] 我的","sourceUrl":"https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u"},
 {"sourceName":"[72ms] vv","sourceUrl":"https://qist.wyfc.qzz.io/jsm.json"},
 {"sourceName":"[142ms] 我的","sourceUrl":"https://gh-proxy.org/raw.githubusercontent.com/bin1site1/bin1site1.github.io/refs/heads/main/OS.json"},
@@ -292,7 +287,7 @@
 {"sourceName":"[221ms] ok","sourceUrl":"https://raw.liucn.cc/box/m.json"},
 {"sourceName":"[225ms] 潇洒","sourceUrl":"https://qist.wyfc.qzz.io/xiaosa/api.json"}
 {"sourceName":"[359ms] 饭太硬","sourceUrl":"https://qist.wyfc.qzz.io/fty.json"}
-{"sourceName":"[396ms] 01","sourceUrl":"https://pz.v88.qzz.io?format=2&source=full"},
+
 {"sourceName":"[415ms] 5","sourceUrl":"https://gh-proxy.org/https://raw.github.com/tly824/TM-TY/main/8.10.json"},
 {"sourceName":"[437ms] https://9280.kstore.space/wex.json","sourceUrl":"https://9280.kstore.space/wex.json"}
 {"sourceName":"[489ms] 1","sourceUrl":"https://9280.kstore.vip/aiwex.json"}
@@ -306,34 +301,31 @@
 //https://fastly.jsdelivr.net/gh/xycvip/YSC@main/DC.json
 
 {"sourceName":"🍭奇奇乐多仓🍭","sourceUrl":"https://12586.kstore.space/123.txt"},
-{"sourceName":"🌸全网主力仓库🌸","sourceUrl":"http://tv.apehn.com/xla.json"},
-{"sourceName":"🎀全网精选仓库🎀","sourceUrl":"http://tv.apehn.com/xlb.json"},
+
+
 
 //https://fastly.jsdelivr.net/gh/B14ckman/TVBox2@main/dcjx.json
 
 {"sourceName":"🎁宝盒","sourceUrl":"https://fastly.jsdelivr.net/gh/guot55/yg@main/dc2.json"},
 {"sourceName":"🎁宝盒","sourceUrl":"https://fastly.jsdelivr.net/gh/guot55/yg@main/dc3.json"}
-{"sourceName":"💚多多优选仓🍭软件接口🍭","sourceUrl":"https://bitbucket.org/xduo/cool/raw/main/ck/公众号多多影音.txt"},
-{"sourceName":"💛多多公众仓🍭完全免费🍭","sourceUrl":"https://bitbucket.org/xduo/cool/raw/main/ck/公众号多多APP.txt"}
-{"sourceName":"💚影视仓多仓🍭","sourceUrl":"https://gitlab.com/noimank/tvbox/-/raw/main/tvboxmuti.json"},
-{"sourceName":"🥳公子仓","sourceUrl":"http://gzc.lzo.publicvm.com/cangku.json"},
+
+
+
 {"sourceName":"🌸全网主力仓库🌸","sourceUrl":"http://tv.apehn.com/xla.json"},
 {"sourceName":"🎀全网精选仓库🎀","sourceUrl":"http://tv.apehn.com/xlb.json"},
-{"sourceName":"💜蜗牛精选仓🍭蜗牛提醒🍭","sourceUrl":"https://tv.蜗牛.top/DS"},
-{"sourceName":"💚蜗牛优选仓🍭软件接口🍭","sourceUrl":"https://tv.蜗牛.top/YX"},
-{"sourceName":"💛蜗牛公众仓🍭完全免费🍭","sourceUrl":"https://tv.蜗牛.top/GG"},
-{"sourceName":"❤️蜗牛聚合仓🍭严禁贩卖🍭","sourceUrl":"https://tv.蜗牛.top/JH"}
+
+
+
 {"sourceName":"💚无邪优选仓🍭热门推荐🍭","sourceUrl":"https://fastly.jsdelivr.net/gh/wxrjck/-YSC-@main/yx.txt"},
 {"sourceName":"💛无邪聚合仓🍭聚合全网🍭","sourceUrl":"https://fastly.jsdelivr.net/gh/wxrjck/-YSC-@main/jh.txt"}
-{"sourceName":"🐋潇洒仓","sourceUrl":"https://fastly.jsdelivr.net/gh/PizazzGY/TVBox_warehouse@main/warehouse.txt"}
-{"sourceName":"🚀优选","sourceUrl":"https://fastly.jsdelivr.net/gh/8qNvKr/TVBOX@main/AAA/02.json"},
+
+
 {"sourceName":"📚拾光仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/xmbjm/xmbjm.github.io@main/ck.json"},
 {"sourceName":"📚拾光趣乐屋1","sourceUrl":"https://xmbjm.github.io/ck.json"}
 {"sourceName":"🎇残月影视(备用)","sourceUrl":"https://fastly.jsdelivr.net/gh/1771245847/TvBox@master/tvbox.txt"},
 {"sourceName":"💯雷蒙影视线路💯","sourceUrl":"https://fastly.jsdelivr.net/gh/n3rddd/N3RD@master/JN/雷蒙影视线路.json"},
 {"sourceName":"💯雷蒙影视专线💯","sourceUrl":"https://fastly.jsdelivr.net/gh/n3rddd/N3RD@master/JN/雷蒙影视专线.json"}
-{"sourceName":"💠水大侠影视仓库","sourceUrl":"https://gitee.com/GK_6_0/json/raw/master/json.txt"},
-{"sourceName":"📺追剧吧影视多仓","sourceUrl":"https://jihulab.com/jw2/jyf/-/raw/main/jihu.json"}
+
 {"sourceName":"📚️物理浮力🍭","sourceUrl":"https://fastly.jsdelivr.net/gh/yyfxz/fl@main/fl.json"},
 {"sourceName":"🤠潇洒科技","sourceUrl":"https://fastly.jsdelivr.net/gh/SCXSVIP/TV@main/xsdc.json"}
 {"sourceName":"🔞18+🔞","sourceUrl":"https://fastly.jsdelivr.net/gh/sundaguanren/pg1@main/hduocang .txt"},
@@ -838,8 +830,8 @@
 //https://fastly.jsdelivr.net/gh/jigedos/house@main/CK1130.JSON
 {"sourceName":"🍵非凡仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/jigedos/house@main/fx1028.json"}
 {"sourceName":"16🔟拾光多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/xmbjm/xmbjm.github.io@main/ck.json"}
-{"sourceName":"❤️天微科技❤️","sourceUrl":"https://qixing.myhkw.com/DC.txt"}
-{"sourceName":"💐优化线路💐","sourceUrl":"https://gitee.com/glytv/tv/raw/main/duocang.txt"}
+
+
 {"sourceName":"📚️物理浮力🍭","sourceUrl":"https://fastly.jsdelivr.net/gh/yyfxz/fl@main/fl.json"},
 
 //https://fastly.jsdelivr.net/gh/jigedos/house@main/ffc.json
@@ -939,45 +931,39 @@
 
 //http://530.my3v.work/f.json
 
-{"sourceName":"①🍱挺好分享多仓库","sourceUrl":"http://ztha.top/TVBox/GYCK.json"},
-{"sourceName":"②🎎蚂蚁影视多仓库","sourceUrl":"https://pan.miaogongzi.net/f/pNFE/%E8%9A%82%E8%9A%81%E4%BB%93%E5%BA%931.txt"},
+
+
 {"sourceName":"③🎁宝盒影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/宝盒多仓.txt"}
-{"sourceName":"⑧🌴青木影视多仓库","sourceUrl":"http://530.my3v.work/qm.json"},
-{"sourceName":"⑨🕵 宋歌影视多仓库","sourceUrl":"http://tv.nxog.top/nxog/ou1.php?url=http://tv.nxog.top&b=装B小宋哥直播1http://v.nxog.top/jar/live.jpg"},
-{"sourceName":"⑩🛀🏻 小白影视多仓库","sourceUrl":"http://39.101.135.137:8686/"}
-{"sourceName":"14🎇恒星影视多仓库","sourceUrl":"http://530.my3v.work/hxck.json"},
-{"sourceName":"15💖心动影视多仓库","sourceUrl":"http://530.my3v.work/xdck.json"}
-{"sourceName":"17⛵️壹梦影视多仓库","sourceUrl":"http://530.my3v.work/3.json"},
-{"sourceName":"18💠水大侠影视仓库","sourceUrl":"https://gitee.com/GK_6_0/json/raw/master/json.txt"},
-{"sourceName":"19📺追剧吧影视多仓","sourceUrl":"https://jihulab.com/jw2/jyf/-/raw/main/jihu.json"}
-{"sourceName":"24❤️爱TV吧多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/daku.txt"},
-{"sourceName":"25🦠有毒影视科技仓","sourceUrl":"https://tv.youdu.fan:666/"}
+
+
+
+
+
+{"sourceName":"24❤️爱TV吧多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/daku.txt"}
 {"sourceName":"28💐多多多影视仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/多多多仓.txt"},
-{"sourceName":"29🐳潇洒个人多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/PizazzGY/TVBox_warehouse@main/warehouse.txt"},
-{"sourceName":"30🌀奇奇影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/yyfxz/qqtv@main/qq.json"},
-{"sourceName":"31🔮鼓楼影视多仓库","sourceUrl":"https://raw.gitmirror.com/ZTHA000/tvbox/main/flck.json"},
-{"sourceName":"32☕元佬影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/元老库.txt"},
-{"sourceName":"33🌸荷花影视多仓库","sourceUrl":"https://jihulab.com/z-blog/xh2/-/raw/main/t3.json"}
-{"sourceName":"35🍷蚂蚁影视二仓库","sourceUrl":"https://pan.miaogongzi.net/f/EdSe/%E8%9A%82%E8%9A%81%E7%AA%9D2%E5%B1%80.txt"},
-{"sourceName":"36🍷蚂蚁影视三仓库","sourceUrl":"https://pan.miaogongzi.net/f/NpUo/%E8%9A%82%E8%9A%81%E7%AA%9D3%E5%B1%80.txt"},
-{"sourceName":"37🍷蚂蚁影视四仓库","sourceUrl":"https://pan.miaogongzi.net/f/95Hw/%E8%9A%82%E8%9A%81%E7%AA%9D4.txt"},
+
+
+
+{"sourceName":"32☕元佬影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/元老库.txt"}
+
+
+
 
 //https://gitlab.com/dokiss/tvbox/-/raw/main/聚合多仓.json
 
-{"sourceName":"③🎁宝盒影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/宝盒多仓.txt"},
-{"sourceName":"④🍚饭太硬多仓仓库","sourceUrl":"https://d.kstore.space/download/2904/236.txt"}
-{"sourceName":"⑦🌟星星影视多仓库","sourceUrl":"http://154.3.2.66:8889/down/YgOQS9WjkF6R.txt"},
+{"sourceName":"③🎁宝盒影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/宝盒多仓.txt"}
+
 {"sourceName":"⑧🌴青木影视多仓库","sourceUrl":"http://530.my3v.work/qm.json"}
 {"sourceName":"11💐多多多影视仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/多多多仓.txt"}
 {"sourceName":"15💖心动影视多仓库","sourceUrl":"http://530.my3v.work/xdck.json"}
 {"sourceName":"18💠水大侠影视仓库","sourceUrl":"https://gitee.com/GK_6_0/json/raw/master/json.txt"},
 {"sourceName":"19📺追剧吧影视多仓","sourceUrl":"https://jihulab.com/jw2/jyf/-/raw/main/jihu.json"}
-{"sourceName":"22🏵日后魔改多仓库","sourceUrl":"http://rihou.vip:6"}
+
 {"sourceName":"29🐳潇洒个人多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/PizazzGY/TVBox_warehouse@main/warehouse.txt"},
 {"sourceName":"30🌀奇奇影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/yyfxz/qqtv@main/qq.json"}
 {"sourceName":"32☕元佬影视多仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/txtvv/txtv@main/ku/元老库.txt"},
 {"sourceName":"33🌸荷花影视多仓库","sourceUrl":"https://jihulab.com/z-blog/xh2/-/raw/main/t3.json"},
-{"sourceName":"34♻️优质聚合多线路","sourceUrl":"https://ghfast.top/raw.githubusercontent.com/sf467/Tvbox1/main/优质.json"},
+
 
 //https://fastly.jsdelivr.net/gh/hd9211/Tvbox1@main/wuheng18_ysc.json
 {"sourceName":"wuheng18_ysc01","sourceUrl":"https://fastly.jsdelivr.net/gh/wuheng18/ysc@master/01.jpg"},
@@ -1053,7 +1039,7 @@
 {"sourceName":"Tinker-TTW_FL-DC","sourceUrl":"https://fastly.jsdelivr.net/gh/Tinker-TTW/TVBOX@main/FL-DC.json"},
 {"sourceName":"dalazhi-CR","sourceUrl":"https://fastly.jsdelivr.net/gh/dalazhi/tvbox@main/jiekou/fuli"}
 {"sourceName":"cnyuensui-福利","sourceUrl":"https://fastly.jsdelivr.net/gh/cnyuensui/TVBOX-source@main/福利.json"}
-{"sourceName":"hiboxs-h","sourceUrl":"https://fastly.jsdelivr.net/gh/hiboxs/a@main/h.json"}
+
 {"sourceName":"仓库","sourceUrl":"https://fastly.jsdelivr.net/gh/xiongjian83/TvBox@main/XJ.json"},
 {"sourceName":"优质","sourceUrl":"https://fastly.jsdelivr.net/gh/xiongjian83/TvBox@main/YZ.json"},
 {"sourceName":"18+","sourceUrl":"https://fastly.jsdelivr.net/gh/xiongjian83/TvBox@main/18CR.json"},
