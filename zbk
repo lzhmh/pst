@@ -9,12 +9,12 @@
        {"url":"https://cdn.jsdelivr.net/gh/lzhmh/pd@main/30","name":"②Ⓜ️豫CDN"},
        {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30","name":"③Ⓜ️豫Gh"},
        	   
-       {"url":"https://gitee.com/hnkfmh/Mobtee/raw/master/33","name":"Ⓜ️豫移T"},
-       {"url":"https://gitee.com/hnkfmh/Unitee/raw/master/22","name":"Ⓤ联信T"},
-
-       {"url":"https://raw.githubusercontent.com/lzhmh/cs/refs/heads/main/cs","name":"🍭测试R"},
-       {"url":"https://gitee.com/hnkfmh/cs/raw/master/22","name":"🍭测试T"},
-
+       {"url":"https://raw.githubusercontent.com/lzhmh/cs/main/cs","name":"🍭测试HR"},
+       {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/cs/main/cs","name":"🍭测试GH"},
+	   
+       //{"url":"https://gitee.com/hnkfmh/cs/raw/master/22","name":"🍭测试T"},
+      // {"url":"https://gitee.com/hnkfmh/Mobtee/raw/master/33","name":"Ⓜ️豫移T"},
+      // {"url":"https://gitee.com/hnkfmh/Unitee/raw/master/22","name":"Ⓤ联信T"},
        ///{"url":"https://notabug.org/lzhmh/notaMob/raw/master/77","name":"④📱豫移N"},
        ///{"url":"https://pastebin.com/raw/t55EkYEg","name":"⑤📱豫移P"},
        ///{"url":"https://notabug.org/lzhmh/notaUni/raw/master/66","name":"④☎联信N"},
