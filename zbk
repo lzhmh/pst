@@ -1,4 +1,4 @@
-//261217
+//261228
 {
 "urls": [    
        {"url":"https://raw.githubusercontent.com/lzhmh/uniwb/main/uniwb","name":"①Ⓤ联信HRA"},
@@ -10,8 +10,9 @@
        {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/pd/main/30","name":"③Ⓜ️豫Gh"},
        	   
        {"url":"https://raw.githubusercontent.com/lzhmh/cs/main/cs","name":"🍭测试HR"},
-       {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/cs/main/cs","name":"🍭测试GH"},
+       {"url":"https://ghproxy.net/https://raw.githubusercontent.com/lzhmh/cs/main/cs","name":"🔎测试GH"},
 	   
+       {"url":"clan://localhost/1tv/00","name":"🚀本地00"},	   
        //{"url":"https://gitee.com/hnkfmh/cs/raw/master/22","name":"🍭测试T"},
       // {"url":"https://gitee.com/hnkfmh/Mobtee/raw/master/33","name":"Ⓜ️豫移T"},
       // {"url":"https://gitee.com/hnkfmh/Unitee/raw/master/22","name":"Ⓤ联信T"},
